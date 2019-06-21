@@ -2,3 +2,4 @@
 ***
 
 Welcome to the blueprintstandard wiki!
+![](https://github.com/SerhatSelim/blueprintstandard/blob/master/BPSDiagram.png)
